@@ -1,0 +1,19 @@
+# Eclipse workspace files
+.metadata/
+
+# Generated class files
+bin/
+*.class
+
+# Access lock files
+*.laccdb
+*.ldb
+
+# Logs and local environment files
+*.log
+.env
+.env.*
+
+# Operating system files
+Thumbs.db
+.DS_Store
